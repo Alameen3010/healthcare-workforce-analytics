@@ -332,6 +332,16 @@ It does not contain real patient records, confidential employee information, or 
 
 Performance thresholds are illustrative and do not represent validated healthcare industry benchmarks.
 
+## Technical Documentation
+
+Additional technical documentation is available for a detailed understanding of the analytical model, calculation logic, and quality assurance process.
+
+| Document | Description |
+|---|---|
+| [DAX Measures](documentation/dax-measures.md) | All 10 DAX formulas, calculation logic, measure dependencies, and KPI validation |
+| [Data Dictionary](documentation/data-dictionary.md) | Definitions of 25 data columns, five relational tables, data types, and model relationships |
+| [Validation & Testing](documentation/validation-testing.md) | Manual validation checks, functional testing, defect resolution, and regression testing |
+
 ## Author
 
 **Al-Ameen Alliu**
